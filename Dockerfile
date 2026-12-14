@@ -1,6 +1,6 @@
 FROM hashicorp/terraform:1.16 AS terraform
 
-FROM alpine:3.24.2
+FROM alpine:3.25.0
 
 # Copy all needed files
 COPY --from=terraform /bin/terraform /usr/bin/terraform
