@@ -1,6 +1,9 @@
+# check=skip=InvalidDefaultArgInFrom
+
+ARG ALPINE_VERSION
 FROM hashicorp/terraform:1.16 AS terraform
 
-FROM alpine:3.24.2
+FROM alpine:${ALPINE_VERSION}
 
 # Copy all needed files
 COPY --from=terraform /bin/terraform /usr/bin/terraform
