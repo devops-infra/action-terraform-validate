@@ -1,7 +1,7 @@
 # check=skip=InvalidDefaultArgInFrom
 
 ARG ALPINE_VERSION
-FROM hashicorp/terraform:1.16 AS terraform
+FROM hashicorp/terraform:1.17 AS terraform
 
 FROM alpine:${ALPINE_VERSION}
 
